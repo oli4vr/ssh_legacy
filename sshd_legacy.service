@@ -1,0 +1,11 @@
+[Unit]
+Description=OpenSSH Legacy Daemon
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/opt/ssh-legacy/sbin/sshd -D -f /etc/ssh/sshd_config_legacy -h /etc/ssh/ssh_host_rsa_key
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+Port 44222
+ListenAddress 0.0.0.0
+PermitRootLogin yes
+AuthorizedKeysFile .ssh/authorized_keys
+PasswordAuthentication yes
+KbdInteractiveAuthentication no
+X11Forwarding yes
+PrintMotd no
+ClientAliveInterval 180
+Subsystem sftp /opt/ssh-legacy/lib/sftp-server
+AcceptEnv LANG LC_CTYPE LC_NUMERIC LC_TIME LC_COLLATE LC_MONETARY LC_MESSAGES
+AcceptEnv LC_PAPER LC_NAME LC_ADDRESS LC_TELEPHONE LC_MEASUREMENT
+AcceptEnv LC_IDENTIFICATION LC_ALL
+ChallengeResponseAuthentication no
+PasswordAuthentication yes
+HostKeyAlgorithms +ssh-rsa
